@@ -1,0 +1,43 @@
+PHISHING EMAIL ANALYSIS
+
+Sample Email:
+
+From: support@paypa1.com
+Subject: Urgent! Your account will be suspended
+
+Dear User,
+
+Your account has been compromised. Please click the link below to verify your account immediately:
+
+http://paypal-secure-login.xyz
+
+Failure to do so will result in account suspension.
+
+Thank you,
+PayPal Team
+
+
+----------------------------------------
+
+Analysis:
+
+1. Sender Email:
+The sender email "support@paypa1.com" is suspicious because it uses "paypa1" instead of "paypal". This is a spoofed email.
+
+2. Suspicious Link:
+The link "http://paypal-secure-login.xyz" is not an official PayPal domain. It is likely a fake website used to steal user information.
+
+3. Urgent Language:
+The email uses threatening language like "account will be suspended" to create panic and force immediate action.
+
+4. Generic Greeting:
+The email starts with "Dear User" instead of the recipient's name, which is a common sign of phishing.
+
+5. Grammar Issues:
+The email contains simple and non-professional language, which is unusual for official communication.
+
+6. Mismatch and Fake Domain:
+The sender email and link do not match the official PayPal domain, indicating a phishing attempt.
+
+Conclusion:
+This email is a phishing attack designed to trick users into clicking a malicious link and revealing sensitive information.
